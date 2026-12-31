@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"cd D:/ai-office; grep -rlI --include=*.md -iE \\\"github\\\\.io|pages\\\\.dev|netlify\\\\.app|vercel\\\\.app|railway\\\\.app\\\" .harness vault/03_지식/활용방안 설치 2>/dev/null | head; gh auth status 2>&1 | he...",
+  "error": "Exit code 3\n.harness/research_notes/성인 ADHD 실제 대안 전체 조사/2_해외_당사자생활_상품.md\n.harness/research_notes/성인 ADHD 실제 대안 전체 조사/7_상품화_판매사례.md\n.harness/요청_원장.md\n.harness/인계_2026-10-21.md\n.harness/인계_2026-10-24.md\n.harness/인계_2026-12-10.md\n.harness/인계_2026-12-27.md\n.harness/인계_2026-12-28.md\n.harness/인계_2026-12-29.md\n.harness/지시/1225-0341_AI비서/결정기록.md\ngithub.com\n  ✓ Logged in to github.com account yoohojong (keyring)\n  - Active account: true\n  - Git operations protocol: https\n  - Token: gho_******************...",
+  "timestamp": "2026-12-31T22:31:13.926Z",
+  "retry_count": 1
+}
